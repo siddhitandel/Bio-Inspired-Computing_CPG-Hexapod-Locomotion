@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+beast_env/
+env/
+venv/
+*.sif
+log*.txt
+.DS_Store
